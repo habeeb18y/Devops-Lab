@@ -7,16 +7,16 @@ npm install express
 
 sudo docker build -t p06 .
 
-sudo docker tag p06 ashwinaithalg/prgm6
+sudo docker tag p06 habeebulla/prgm6
 
-sudo docker login -u ashwinaithalg
+sudo docker login -u habeebulla
 
-sudo docker push ashwinaithalg/prgm6
-sudo docker tag p06 ghcr.io/ashwin5304/prgm6 
+sudo docker push habeebulla/prgm6
+sudo docker tag p06 ghcr.io/habeeb18y/prgm6 
 
-echo "YOUR_NEW_GITHUB_PAT" | sudo docker login ghcr.io -u Ashwin5304 --password-stdin
+echo "YOUR_NEW_GITHUB_PAT" | sudo docker login ghcr.io -u habeeb18y --password-stdin
 
-sudo docker push ghcr.io/ashwin5304/prgm6:latest
+sudo docker push ghcr.io/habeeb18y/prgm6:latest
 
 
 git init 
@@ -26,6 +26,6 @@ git config --global user.name / email
 git commit -m " " 
 git branch -M main 
 
-git remote add origin https://github.com/Ashwin5304/repo_name.git 
+git remote add origin https://github.com/habeeb18y/repo_name.git 
 
 git push -u origin main 
