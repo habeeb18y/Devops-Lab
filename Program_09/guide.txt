@@ -1,0 +1,28 @@
+minikube start
+minikube status
+
+minikube delete
+minikube start --driver=docker
+minikube status
+
+kubectl apply -f namespaces.yaml
+kubectl apply -f pods.yaml
+
+
+//verify pods by namespace
+kubectl get pods -n dev 
+kubectl get pods -n prod 
+
+//All running pods
+kubectl get pods -A
+
+//Default namespace pods
+kubectl get pods
+
+//Filtering pods by labels
+kubectl get pods -n dev -l app=frontend
+kubectl get pods -n prod -l app=backend
+
+//All pods with Lables
+kubectl get pods -A --show-labels
+
